@@ -1,0 +1,22 @@
+# Data: COCO images and annotations are too large for GitHub.
+data/
+
+# COCO-LT files, downloaded from the Distribution-Balanced Loss repository
+appendix/
+
+# Old code not used in the final analysis
+old programs/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Project proposal and report
+documentation/
+
+# macOS and editors
+.DS_Store
+.vscode/
